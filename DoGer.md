@@ -1,4 +1,5 @@
-[DoGer](https://github.com/tosh17/DoGer)
+# [DoGer](https://github.com/tosh17/DoGer)
+
 Проект по курсу Популярные библиотеки
 В проекте используеться архитектура MVP(в том числе для recyclerview используется пассивный адаптер)
 Так для rest запросов Retrofit2, асинхроность rx2, Di - dagger2, повороты экрана переживаем вместе с Moxy
