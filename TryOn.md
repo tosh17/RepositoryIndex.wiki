@@ -1,0 +1,2 @@
+1. [Connectivity](https://blog.stylingandroid.com/connectivity/?utm_source=feedly&utm_medium=rss&utm_campaign=connectivity)
+2. [Coroutines: First things first](https://medium.com/androiddevelopers/coroutines-first-things-first-e6187bf3bb21)
