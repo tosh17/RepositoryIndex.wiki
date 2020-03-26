@@ -1,0 +1,1 @@
+1.[Motion Toast — красивые уведомления для Android на Kotlin. Бывают разных видов и, соответственно, разных цветов, поддерживают темные темы, анимацию. ](https://github.com/Spikeysanju/MotionToast)
