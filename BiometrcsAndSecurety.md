@@ -2,4 +2,4 @@
 
 [GitLink](https://github.com/tosh17/BiometrcsAndSecurety)
 [[Kotlin]]
-[[Biometrcs]][[CheckRoot]][[EncryptedSharedPreferences]][[Encrypt]]
+[[Biometrcs]] [[CheckRoot]] [[EncryptedSharedPreferences]] [[Encrypt]]
