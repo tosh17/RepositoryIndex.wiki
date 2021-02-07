@@ -4,6 +4,7 @@
 3. [Disign](Disign)
 4. [Android Base](AndroidBase)
 5. [Android Media](AndroidMedia)
+6. [Patters and Architecture](PattersAndArchitecture)
 ## Учебные проекты 
 1. [DoGer](DoGer)
 2. [BiometrcsAndSecurety](BiometrcsAndSecurety)
